@@ -1,0 +1,16 @@
+GET http://localhost:5000/posts
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiT3ZpeWEiLCJpYXQiOjE3MjIzNDA0ODksImV4cCI6MTcyMjM0MDUwNH0.c1L-cXw--4KHoF5D85dVC--G87-SmlQuK8M9hfEXKUg
+###
+POST http://localhost:5000/login
+Content-Type: application/json
+
+{
+    "username":"Oviya"
+}
+###
+POST  http://localhost:5000/token
+Content-Type:application/json
+
+{
+    "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiT3ZpeWEiLCJpYXQiOjE3MjIzNDA0NTR9.wmO6YvEYUpL4FmHIjAwZR5sVxWxHbVXd1mFud4aGIaY"
+}
